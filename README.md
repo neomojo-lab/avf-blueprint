@@ -77,6 +77,15 @@ Die `.claude/CLAUDE.md` steuert wie Claude Code arbeitet:
 2. **Projekt-Regeln aendern:** Editiere `.claude/CLAUDE.md` im jeweiligen Projekt
 3. **Neue Regel hinzufuegen:** Einfach eine neue Zeile unter der passenden Sektion
 
+## Wichtige Regeln
+
+### Deployment
+- **NIEMALS lokale Builds ausfuehren** (npm run build, next build, etc.)
+- Deployment ausschliesslich ueber Vercel — entweder via `git push` oder Vercel MCP
+- Lokale Entwicklung nur mit: `npm run dev`
+- Bei Build-Fehlern: Vercel-Logs pruefen, nicht lokal debuggen
+- **Grund:** Lokale Build-Umgebungen weichen von Vercel ab und verursachen unnoetige Fehler
+
 ## Tipps
 
 - **Wochenend-Sprint:** Das Template priorisiert Website → Pricing → Payment

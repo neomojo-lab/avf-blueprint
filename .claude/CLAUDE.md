@@ -35,3 +35,10 @@
 - Keine API-Keys in den Code schreiben
 - Vor destruktiven Aktionen (Loeschen, Ueberschreiben) immer kurz bestaetigen
 - Environment Variables ueber .env.local verwalten
+
+## Deployment-Regeln
+- NIEMALS lokale Builds ausfuehren (npm run build, next build, etc.)
+- Deployment ausschliesslich ueber Vercel — entweder via git push oder Vercel MCP
+- Lokale Entwicklung nur mit: npm run dev
+- Bei Build-Fehlern: Vercel-Logs pruefen, nicht lokal debuggen
+- Grund: Lokale Build-Umgebungen weichen von Vercel ab und verursachen unnoetige Fehler

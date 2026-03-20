@@ -17,6 +17,13 @@ Wenn wenig Zeit ist, fokussiere in dieser Reihenfolge:
 2. **Pricing** — Preismodell klar definiert und sichtbar
 3. **Payment** — Stripe/Checkout funktioniert end-to-end
 
+## Deployment-Regeln
+- NIEMALS lokale Builds ausfuehren (npm run build, next build, etc.)
+- Deployment ausschliesslich ueber Vercel — entweder via git push oder Vercel MCP
+- Lokale Entwicklung nur mit: npm run dev
+- Bei Build-Fehlern: Vercel-Logs pruefen, nicht lokal debuggen
+- Grund: Lokale Build-Umgebungen weichen von Vercel ab und verursachen unnoetige Fehler
+
 ## Projekt-spezifische Regeln
 <!-- Hier eigene Regeln ergaenzen, z.B.: -->
 <!-- - Alle API-Routen muessen rate-limited sein -->
