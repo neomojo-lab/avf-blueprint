@@ -117,6 +117,20 @@ else
     warn "MCP Server: Cloudflare — manuell pruefen"
 fi
 
+# GitHub
+if claude mcp add --transport http --scope user github https://api.githubcopilot.com/mcp/ 2>/dev/null; then
+    info "MCP Server: GitHub konfiguriert"
+else
+    warn "MCP Server: GitHub — manuell pruefen"
+fi
+
+# Stripe
+if claude mcp add --transport http --scope user stripe https://mcp.stripe.com 2>/dev/null; then
+    info "MCP Server: Stripe konfiguriert"
+else
+    warn "MCP Server: Stripe — manuell pruefen"
+fi
+
 echo ""
 
 # -----------------------------------------------------------------------------

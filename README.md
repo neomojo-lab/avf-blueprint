@@ -26,7 +26,9 @@ claude mcp list
 Das Setup-Script installiert automatisch:
 - Git HTTPS-Config (kein SSH noetig)
 - Claude Code Plugins: Superpowers, Claude Mem, UI/UX Pro Max
-- MCP Server: Vercel, Supabase, Sentry, Cloudflare
+- MCP Server: Vercel, Supabase, Sentry, Cloudflare, GitHub, Stripe
+  - **GitHub MCP:** Issues, PRs, Branches direkt aus Claude Code verwalten
+  - **Stripe MCP:** Payments, Subscriptions, Kunden direkt verwalten
 - Globale CLAUDE.md Regeln
 
 ## Neues Produkt starten
