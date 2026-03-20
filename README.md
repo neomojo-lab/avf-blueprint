@@ -29,6 +29,7 @@ Das Setup-Script installiert automatisch:
 - MCP Server: Vercel, Supabase, Sentry, Cloudflare, GitHub, Stripe
   - **GitHub MCP:** Issues, PRs, Branches direkt aus Claude Code verwalten
   - **Stripe MCP:** Payments, Subscriptions, Kunden direkt verwalten
+  - **Firecrawl MCP:** Websites scrapen, analysieren und in strukturierte Daten umwandeln (eigener API-Key erforderlich: firecrawl.dev)
 - Globale CLAUDE.md Regeln
 
 ## Neues Produkt starten

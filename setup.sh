@@ -131,6 +131,14 @@ else
     warn "MCP Server: Stripe — manuell pruefen"
 fi
 
+# Firecrawl
+if claude mcp add --transport http --scope user firecrawl https://mcp.firecrawl.dev 2>/dev/null; then
+    info "MCP Server: Firecrawl konfiguriert"
+else
+    warn "MCP Server: Firecrawl — manuell pruefen"
+fi
+echo "⚠️  Bitte setze deinen Firecrawl API Key: export FIRECRAWL_API_KEY='dein-key-hier'"
+
 echo ""
 
 # -----------------------------------------------------------------------------
