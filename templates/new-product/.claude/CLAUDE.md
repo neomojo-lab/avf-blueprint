@@ -24,6 +24,14 @@ Wenn wenig Zeit ist, fokussiere in dieser Reihenfolge:
 - Bei Build-Fehlern: Vercel-Logs pruefen, nicht lokal debuggen
 - Grund: Lokale Build-Umgebungen weichen von Vercel ab und verursachen unnoetige Fehler
 
+## Sprint-System
+- Beim Start jeder neuen Session automatisch fragen: "Arbeiten wir an einem laufenden Sprint oder starten wir einen neuen?"
+- Bei neuem Sprint: SPRINT.md im Projektordner erstellen mit Ziel, Aufgaben und Startdatum
+- Waehrend des Sprints: Fortschritt automatisch in SPRINT.md aktualisieren
+- Bei "Sprint abschliessen": Zusammenfassung in SPRINT.md, Entscheidungen in DECISIONS.md, offene Punkte in naechsten Sprint uebertragen
+- Yimeng-Aufgaben immer in YIMENG.md festhalten — klar, kurz, ohne Fachjargon
+- Sprintlaenge ist flexibel — kein festes Zeitfenster
+
 ## Projekt-spezifische Regeln
 <!-- Hier eigene Regeln ergaenzen, z.B.: -->
 <!-- - Alle API-Routen muessen rate-limited sein -->
